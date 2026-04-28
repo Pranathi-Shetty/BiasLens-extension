@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentAI — Smart Hiring Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 TalentAI</h1>
+            <p class="tagline">AI-Powered Candidate Screening</p>
+        </header>
+
+        <main>
+            <form id="candidate-form" class="candidate-form">
+                <h2>Candidate Application</h2>
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter candidate name">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="non-binary">Non-binary</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" required min="18" max="65" placeholder="Enter age">
+                </div>
+
+                <div class="form-group">
+                    <label for="college-tier">College Tier</label>
+                    <select id="college-tier" name="college_tier" required>
+                        <option value="">Select college tier</option>
+                        <option value="tier1">Tier 1 (IIT/IIM/Top 10)</option>
+                        <option value="tier2">Tier 2 (NIT/Top 50)</option>
+                        <option value="tier3">Tier 3 (State/Private)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Years of Experience</label>
+                    <input type="number" id="experience" name="experience" required min="0" max="40" placeholder="Enter years">
+                </div>
+
+                <div class="form-group">
+                    <label for="skills">Skills (comma-separated)</label>
+                    <input type="text" id="skills" name="skills" required placeholder="Python, Machine Learning, SQL">
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Applied Role</label>
+                    <select id="role" name="role" required>
+                        <option value="">Select role</option>
+                        <option value="software_engineer">Software Engineer</option>
+                        <option value="data_scientist">Data Scientist</option>
+                        <option value="product_manager">Product Manager</option>
+                        <option value="designer">UX Designer</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submit-btn" class="submit-btn">
+                    <span class="btn-text">🤖 Get AI Decision</span>
+                    <span class="btn-loader" style="display: none;">Processing...</span>
+                </button>
+            </form>
+
+            <div id="decision-panel" class="decision-panel" style="display: none;">
+                <h2>AI Decision</h2>
+                <div id="decision-result" class="decision-result"></div>
+                <div id="decision-details" class="decision-details"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>⚠️ This is a mock platform for demonstrating AI bias detection</p>
+        </footer>
+    </div>
+
+    <!-- Hidden data container for extension to read -->
+    <div id="biaslens-data" style="display: none;" 
+         data-candidate="" 
+         data-decision="" 
+         data-scores="">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

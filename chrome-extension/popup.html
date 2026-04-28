@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BiasLens</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', -apple-system, sans-serif;
+            width: 300px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .logo {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+        
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        
+        .tagline {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+        
+        .info-section {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        
+        .info-section h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .info-section p {
+            font-size: 13px;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+        
+        .features {
+            list-style: none;
+        }
+        
+        .features li {
+            font-size: 13px;
+            padding: 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            font-size: 13px;
+        }
+        
+        .status.active {
+            background: rgba(76, 175, 80, 0.3);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 16px;
+            font-size: 11px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">🔍</div>
+        <h1>BiasLens</h1>
+        <p class="tagline">See the bias before it decides your future</p>
+    </div>
+    
+    <div class="info-section">
+        <h3>🎯 How It Works</h3>
+        <p>BiasLens automatically detects AI hiring decisions and analyzes them for potential bias based on gender, age, and educational background.</p>
+    </div>
+    
+    <div class="info-section">
+        <h3>✨ Features</h3>
+        <ul class="features">
+            <li>📊 Real-time bias scoring</li>
+            <li>🔄 Counterfactual analysis</li>
+            <li>💡 AI-powered explanations</li>
+            <li>📄 Downloadable bias receipts</li>
+        </ul>
+    </div>
+    
+    <div class="status" id="status">
+        Navigate to a hiring platform to begin
+    </div>
+    
+    <div class="footer">
+        <p>BiasLens v1.0.0 | Built for AI Transparency</p>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

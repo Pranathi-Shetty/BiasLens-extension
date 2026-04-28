@@ -1,0 +1,33 @@
+{
+    "manifest_version": 3,
+    "name": "BiasLens",
+    "version": "1.0.0",
+    "description": "See the bias before it decides your future. AI fairness auditing for hiring platforms.",
+    "author": "BiasLens Team",
+    
+    "permissions": [
+        "activeTab",
+        "storage"
+    ],
+    
+    "host_permissions": [
+        "http://localhost:*/*",
+        "http://127.0.0.1:*/*"
+    ],
+    
+    "action": {
+        "default_popup": "popup.html"
+    },
+    
+    "content_scripts": [
+        {
+            "matches": [
+                "http://localhost:*/*",
+                "http://127.0.0.1:*/*",
+                "file:///*"
+            ],
+            "js": ["content.js"],
+            "css": ["styles.css"]
+        }
+    ]
+}

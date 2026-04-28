@@ -1,0 +1,313 @@
+/* BiasLens Extension Styles */
+
+#biaslens-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+    z-index: 999998;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#biaslens-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(102, 126, 234, 0.5);
+}
+
+#biaslens-overlay {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 360px;
+    max-height: calc(100vh - 40px);
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    z-index: 999999;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+    transform: translateX(400px);
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#biaslens-overlay.visible {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.biaslens-container {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 40px);
+}
+
+.biaslens-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.biaslens-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-icon {
+    font-size: 20px;
+}
+
+.logo-text {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.biaslens-close {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.biaslens-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.biaslens-content {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.biaslens-waiting,
+.biaslens-loading,
+.biaslens-error {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+}
+
+.biaslens-error {
+    color: #F44336;
+}
+
+.hint {
+    font-size: 13px;
+    color: #999;
+    margin-top: 8px;
+}
+
+/* Bias Score Section */
+.biaslens-score-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bias-meter {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.bias-meter-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.bias-score-display {
+    margin-bottom: 8px;
+}
+
+.score-number {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.score-label {
+    font-size: 18px;
+    color: #999;
+}
+
+.bias-level {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Decision Summary */
+.biaslens-decision-summary {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+
+.biaslens-decision-summary h4 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.outcome-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.outcome-badge.accepted {
+    background: #d4edda;
+    color: #155724;
+}
+
+.outcome-badge.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.outcome-badge.waitlisted {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* Bias Flags */
+.biaslens-flags {
+    margin-bottom: 16px;
+}
+
+.biaslens-flags h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.flag-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    color: #555;
+}
+
+.flag-item:last-child {
+    border-bottom: none;
+}
+
+.flag-icon {
+    color: #F44336;
+}
+
+/* Action Buttons */
+.biaslens-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.biaslens-btn {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.biaslens-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.biaslens-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.biaslens-btn.primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.biaslens-btn.secondary {
+    background: #f0f0f0;
+    color: #333;
+}
+
+/* Explanation */
+.biaslens-explanation {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+
+.biaslens-explanation h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.explanation-content {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.explanation-content .loading {
+    color: #999;
+    font-style: italic;
+}
+
+.explanation-content .error {
+    color: #F44336;
+}
+
+/* Receipt Link */
+.biaslens-receipt-link {
+    text-align: center;
+    padding: 12px;
+    background: #e8f5e9;
+    border-radius: 8px;
+}
+
+.biaslens-receipt-link a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.biaslens-receipt-link a:hover {
+    text-decoration: underline;
+}
